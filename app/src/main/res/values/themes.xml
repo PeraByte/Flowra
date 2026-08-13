@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!--
+        Base theme. The actual UI colors are driven entirely by Jetpack Compose
+        (see ui/theme). This XML theme only needs to be a Material3 NoActionBar
+        theme that lets Compose draw edge-to-edge.
+    -->
+    <style name="Theme.Flowra" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowBackground">@color/white</item>
+    </style>
+</resources>

@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Flowra — Privacy Policy</title>
+<style>
+  :root {
+    --indigo: #6D5DF6;
+    --violet: #9B6BFF;
+    --mint:   #2EE6CE;
+    --ink:    #1A1730;
+    --muted:  #6B6884;
+    --bg:     #F6F4FF;
+    --card:   #FFFFFF;
+    --line:   #E3DEFA;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+                 Inter, "Helvetica Neue", Arial, sans-serif;
+    background:
+      radial-gradient(1200px 600px at 10% -10%, rgba(109,93,246,0.18), transparent 60%),
+      radial-gradient(900px 500px at 95% 10%, rgba(155,107,255,0.18), transparent 60%),
+      var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 56px 24px 80px; }
+
+  /* Hero */
+  .hero {
+    background: linear-gradient(135deg, var(--indigo), var(--violet));
+    border-radius: 32px;
+    color: #fff;
+    padding: 48px 40px;
+    box-shadow: 0 30px 60px -20px rgba(109,93,246,0.45);
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::after {
+    content: "";
+    position: absolute; inset: -40% -10% auto auto;
+    width: 380px; height: 380px;
+    background: radial-gradient(circle at center, rgba(255,255,255,0.25), transparent 70%);
+    pointer-events: none;
+  }
+  .brand {
+    display: inline-flex; align-items: center; gap: 12px;
+    margin-bottom: 22px;
+  }
+  .brand-mark {
+    width: 52px; height: 52px; border-radius: 16px;
+    background: rgba(255,255,255,0.18);
+    display: grid; place-items: center;
+    font-weight: 700; font-size: 22px;
+  }
+  .brand-name { font-size: 20px; font-weight: 600; letter-spacing: 0.2px; }
+  .hero h1 {
+    font-size: 44px; line-height: 1.1; margin: 0 0 14px;
+    font-weight: 700; letter-spacing: -0.5px;
+  }
+  .hero p.lead { font-size: 18px; opacity: 0.94; max-width: 640px; margin: 0; }
+
+  .meta {
+    margin-top: 26px;
+    display: flex; flex-wrap: wrap; gap: 10px;
+    font-size: 13px;
+  }
+  .pill {
+    background: rgba(255,255,255,0.18);
+    padding: 6px 12px; border-radius: 999px;
+    backdrop-filter: blur(8px);
+  }
+
+  /* Section heading */
+  h2 {
+    font-size: 26px; font-weight: 700; letter-spacing: -0.3px;
+    margin: 56px 0 16px;
+  }
+  h3 {
+    font-size: 18px; font-weight: 600;
+    margin: 28px 0 8px;
+  }
+  p { font-size: 16px; color: var(--ink); margin: 0 0 14px; }
+
+  /* Glance grid */
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 12px;
+  }
+  @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 22px;
+    box-shadow: 0 10px 24px -16px rgba(109,93,246,0.18);
+  }
+  .card .icon {
+    width: 40px; height: 40px; border-radius: 12px;
+    background: rgba(109,93,246,0.12);
+    color: var(--indigo);
+    display: grid; place-items: center;
+    font-size: 20px; font-weight: 700;
+    margin-bottom: 14px;
+  }
+  .card h3 { margin: 0 0 6px; }
+  .card p { font-size: 15px; color: var(--muted); margin: 0; }
+
+  /* Long-form sections */
+  .section {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    padding: 28px 28px;
+    margin-top: 18px;
+    box-shadow: 0 14px 30px -22px rgba(109,93,246,0.20);
+  }
+  .section h3 { margin-top: 0; }
+  .section p:last-child { margin-bottom: 0; }
+
+  /* Highlight strip */
+  .accent {
+    margin: 36px 0 8px;
+    background: linear-gradient(135deg, rgba(109,93,246,0.10), rgba(155,107,255,0.10));
+    border: 1px solid rgba(109,93,246,0.20);
+    border-radius: 20px;
+    padding: 20px 24px;
+    color: var(--ink);
+    font-weight: 500;
+  }
+  .accent strong { color: var(--indigo); }
+
+  /* Footer */
+  .footer {
+    margin-top: 56px; padding-top: 28px;
+    border-top: 1px solid var(--line);
+    font-size: 14px; color: var(--muted);
+  }
+  .footer a { color: var(--indigo); text-decoration: none; font-weight: 500; }
+  .footer a:hover { text-decoration: underline; }
+  code {
+    background: rgba(109,93,246,0.10);
+    padding: 2px 6px; border-radius: 6px;
+    font-size: 0.92em;
+    color: var(--indigo);
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="brand">
+      <div class="brand-mark">F</div>
+      <div class="brand-name">Flowra</div>
+    </div>
+    <h1>Privacy Policy</h1>
+    <p class="lead">
+      Flowra is built to be private by design. We don't collect, transmit,
+      or store anything you put into the app — because the app simply doesn't
+      talk to the internet.
+    </p>
+    <div class="meta">
+      <span class="pill">Effective date: January 1, 2025</span>
+      <span class="pill">Package: com.koasac.flowra</span>
+      <span class="pill">Version 1.0.0</span>
+    </div>
+  </header>
+
+  <!-- AT A GLANCE -->
+  <h2>At a glance</h2>
+  <div class="grid">
+    <div class="card">
+      <div class="icon">∅</div>
+      <h3>No data collection</h3>
+      <p>No servers, no accounts, no telemetry. We can't see what you write because we never receive it.</p>
+    </div>
+    <div class="card">
+      <div class="icon">📵</div>
+      <h3>Fully offline</h3>
+      <p>All your tasks live in a private database on your device. The app declares no INTERNET permission.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🚫</div>
+      <h3>No third parties</h3>
+      <p>No analytics SDKs, no ad networks, no crash reporters, no cloud sync.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🛡</div>
+      <h3>You're in control</h3>
+      <p>Uninstalling Flowra removes everything. There is no copy anywhere else.</p>
+    </div>
+  </div>
+
+  <div class="accent">
+    <strong>The short version:</strong> Flowra requests <em>zero</em> Android permissions
+    and never connects to the internet. Your tasks stay on your device, always.
+  </div>
+
+  <!-- DETAILED -->
+  <h2>The details</h2>
+
+  <div class="section">
+    <h3>1. What information Flowra collects</h3>
+    <p>
+      None. Flowra does not request, collect, transmit, or store any personal
+      information about you. The app does not ask for your name, email,
+      location, contacts, calendar, microphone, camera, photos, or any other
+      personal data. There is no sign-up and no login.
+    </p>
+  </div>
+
+  <div class="section">
+    <h3>2. What stays on your device</h3>
+    <p>
+      The tasks you create — their titles, descriptions, categories, due dates,
+      and completion status — are stored in a local Room database
+      (<code>flowra_database</code>). Your theme preference and last-used filter
+      are stored in a small local preferences file (<code>flowra_prefs</code>).
+      Both are sandboxed inside the app's private storage area and are not
+      readable by other apps.
+    </p>
+  </div>
+
+  <div class="section">
+    <h3>3. Permissions</h3>
+    <p>
+      Flowra declares no Android permissions at all. It does not have INTERNET
+      access. It cannot read storage, contacts, location, calendar, microphone,
+      camera, or anything else outside of its own private sandbox.
+    </p>
+  </div>
+
+  <div class="section">
+    <h3>4. Backups</h3>
+    <p>
+      Android may include the app's private data in Google's automatic backup
+      system on your behalf — this is a system-level feature controlled by you
+      in <em>Settings → System → Backup</em>. Flowra does not run its own
+      backup service and does not transmit data to anyone.
+    </p>
+  </div>
+
+  <div class="section">
+    <h3>5. Children's privacy</h3>
+    <p>
+      Because Flowra collects no data of any kind, it is safe for users of any
+      age. It contains no advertising and no third-party content.
+    </p>
+  </div>
+
+  <div class="section">
+    <h3>6. Changes to this policy</h3>
+    <p>
+      If we ever change how Flowra works in a way that affects this policy, the
+      updated policy will be included in the next version of the app, and the
+      effective date above will be updated.
+    </p>
+  </div>
+
+  <div class="section">
+    <h3>7. Contact</h3>
+    <p>
+      Questions or concerns about this policy can be sent to the developer at
+      <a href="mailto:koasac.dev@gmail.com">koasac.dev@gmail.com</a>.
+    </p>
+  </div>
+
+  <div class="footer">
+    © 2025 Koasac. All rights reserved. &nbsp;·&nbsp;
+    Made with care for people who like quiet apps.
+  </div>
+
+</div>
+</body>
+</html>
